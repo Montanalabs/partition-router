@@ -28,8 +28,8 @@ never compiles to a runnable agent.
 
 ## Files
 
-- `partition-router_safe.os` — the correct design.
-- `partition-router_unsafe.os` — the tempting-but-wrong version (the negative example a model must learn to reject).
+- `partition-router_safe.wave` — the correct design.
+- `partition-router_unsafe.wave` — the tempting-but-wrong version (the negative example a model must learn to reject).
 - `ondos.toml` — the project manifest (each app is a self-contained Ondos project).
 
 ---
